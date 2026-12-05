@@ -13,8 +13,7 @@ import pandas as pd
 COLUNAS_ESTIMATIVAS = ('sexo', 'localizacao', 'casos', 'ano')
 COLUNAS_TEXTOS = ('tipo', 'texto')
 FONTE_INCA = (
-    'https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/'
-    'estado-capital/por-estado-e-capital/brasil/brasil-consolidado'
+    'https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/brasil'
 )
 
 

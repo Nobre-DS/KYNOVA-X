@@ -68,7 +68,7 @@ Acesse o endereço local apresentado pelo Streamlit (geralmente `http://localhos
 
 ## Referências e uso de IA
 
-- INCA: https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/por-estado-e-capital/brasil/brasil-consolidado
+- INCA: https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/brasil
 - ONU/ODS: https://sdgs.un.org/goals
 - FLAN-T5-small: https://huggingface.co/google/flan-t5-small
 - Streamlit: https://docs.streamlit.io/

@@ -134,7 +134,7 @@ O TP4 comprovou integração via POST `/processar_texto` com FLAN-T5-small e JSO
 
 ### 7.6. Fontes e IA utilizada
 
-- INCA. Estimativas de Câncer 2026–2028. https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/por-estado-e-capital/brasil/brasil-consolidado
+- INCA. Estimativas de Câncer 2026–2028. https://www.gov.br/inca/pt-br/assuntos/cancer/numeros/estimativa/estado-capital/brasil
 - Nações Unidas. Objetivos de Desenvolvimento Sustentável. https://sdgs.un.org/goals
 - Hugging Face. `google/flan-t5-small`. https://huggingface.co/google/flan-t5-small
 - Repositório: https://github.com/Nobre-DS/KYNOVA-X
