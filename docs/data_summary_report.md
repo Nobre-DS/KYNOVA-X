@@ -38,12 +38,12 @@ A incorporação dessas fontes será realizada progressivamente, conforme a disp
 
 | Fonte | Dados de interesse | Aplicação na KYNOVA-X | Prioridade |
 |---|---|---|---|
-| INCA — Estimativas 2026–2028 | Estimativas de casos novos de câncer, segundo localização e recortes disponíveis | Contextualização epidemiológica e identificação de prioridades | 1 — Principal |
-| CNES | Estabelecimentos, serviços especializados e equipamentos cadastrados | Mapeamento da oferta assistencial | 2 — Complementar |
-| SIA/SUS | Procedimentos ambulatoriais registrados no SUS | Análise da produção ambulatorial oncológica | 3 — Complementar |
-| SIH/SUS | Internações e procedimentos hospitalares registrados | Análise da produção hospitalar | 3 — Complementar |
-| IBGE | População e informações territoriais | Indicadores populacionais e análises territoriais | 4 — A avaliar |
-| Painel-Oncologia | Indicadores relacionados ao diagnóstico e ao início do tratamento | Análise de aspectos da trajetória assistencial | 4 — Complementar |
+| INCA - Estimativas 2026–2028 | Estimativas de casos novos de câncer, segundo localização e recortes disponíveis | Contextualização epidemiológica e identificação de prioridades | 1 — Principal |
+| CNES | Estabelecimentos, serviços especializados e equipamentos cadastrados | Mapeamento da oferta assistencial | 2 - Complementar |
+| SIA/SUS | Procedimentos ambulatoriais registrados no SUS | Análise da produção ambulatorial oncológica | 3 - Complementar |
+| SIH/SUS | Internações e procedimentos hospitalares registrados | Análise da produção hospitalar | 3 - Complementar |
+| IBGE | População e informações territoriais | Indicadores populacionais e análises territoriais | 4 - A avaliar |
+| Painel-Oncologia | Indicadores relacionados ao diagnóstico e ao início do tratamento | Análise de aspectos da trajetória assistencial | 4 - Complementar |
 
 ## 5. Atualização das Fontes e dos Dados - TP2
 
