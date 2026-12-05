@@ -1,4 +1,4 @@
-# Data Summary Report - KYNOVA-X
+-# Data Summary Report - KYNOVA-X
 
 ## 1. Identificação do Projeto
 
