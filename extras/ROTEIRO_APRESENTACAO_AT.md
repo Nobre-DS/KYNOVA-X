@@ -22,3 +22,9 @@ O professor informou em 03/12/2026 que a apresentação é obrigatória: sortead
 - Não apresentar dados pessoais, senhas ou diretórios de ambiente virtual.
 - Gravar voz e tela com demonstração real; não usar resultados produzidos manualmente como se fossem saída do LLM.
 - Compartilhar link do vídeo não listado/Drive quando o professor orientar; **não inventar URL nem informar vídeo ainda não enviado**.
+
+<!-- KYNOVA_PUBLICO_SUS_AT_INICIO -->
+## Público-alvo e proposta de valor na apresentação
+
+O público-alvo da KYNOVA-X é exclusivamente formado por gestores do SUS nas esferas federal, estadual e municipal. A versão atual demonstra organização, consulta e análise de uma seleção de dados epidemiológicos oficiais, além de recursos técnicos de IA para texto. A integração de indicadores assistenciais e de modelos preditivos representa uma evolução futura e não deve ser anunciada como funcionalidade concluída.
+<!-- KYNOVA_PUBLICO_SUS_AT_FIM -->

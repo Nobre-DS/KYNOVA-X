@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Teste local, dados fictícios</title></head>
+<body><main><h1>Teste técnico de HTML dinâmico (não é dado INCA)</h1><div id="conteudo"></div></main>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    window.setTimeout(() => {
+      const p = document.createElement('p');
+      p.setAttribute('data-renderizado-por-js', 'sim');
+      p.textContent = 'Este parágrafo fictício foi inserido por JavaScript depois do carregamento do HTML.';
+      document.getElementById('conteudo').appendChild(p);
+    }, 250);
+  });
+</script>
+</body></html>

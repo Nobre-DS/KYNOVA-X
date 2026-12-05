@@ -1,0 +1,3 @@
+# Opcional: apenas para testar extração de páginas renderizadas por JavaScript.
+# Não modifica as dependências de execução do AT já validadas.
+playwright>=1.53,<2

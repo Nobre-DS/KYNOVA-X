@@ -179,3 +179,15 @@ Repositório GitHub público: https://github.com/Nobre-DS/KYNOVA-X. Código prev
 ### 8.6. Referências e integridade
 
 INCA (Estimativas de Câncer 2026–2028 e conteúdo institucional coletado); Hugging Face `recogna-nlp/ptt5-base-summ`; documentação pública do FastAPI, Streamlit e GitHub; Objetivos de Desenvolvimento Sustentável das Nações Unidas; ChatGPT/OpenAI como ferramenta de apoio à documentação e ao desenvolvimento, com revisão e testes realizados pela autora. Separar sempre coleta oficial, processamento determinístico, texto gerado pelo LLM e referência editorial.
+
+<!-- KYNOVA_PUBLICO_SUS_AT_INICIO -->
+## Destinação gerencial e interpretação dos dados no Assessment
+
+**Usuários previstos:** exclusivamente gestores do SUS nas esferas federal, estadual e municipal responsáveis pelo planejamento, monitoramento e avaliação da atenção oncológica.
+
+**Uso permitido nesta etapa:** consulta descritiva dos registros selecionados das estimativas do INCA, com indicação da origem e das limitações da amostra. A aplicação não mede a produção assistencial, o tempo de espera nem a capacidade instalada da rede do SUS com as bases atualmente incorporadas.
+
+**Integração futura:** dados do IBGE, CNES, SIA/SUS, SIH/SUS e PAINEL-Oncologia poderão ser utilizados, quando integrados e validados, para complementar análises gerenciais. A seleção de período deverá respeitar a data de referência e a disponibilidade de cada fonte. Não se devem apresentar estimativas publicadas para um triênio como séries históricas independentes nem criar diferenças anuais artificiais.
+
+**Critério de governança:** os indicadores deverão indicar fonte, período, abrangência territorial, população de referência quando aplicável e limitações metodológicas. Análises preditivas ainda não foram implementadas e dependerão de dados históricos e validação específica.
+<!-- KYNOVA_PUBLICO_SUS_AT_FIM -->

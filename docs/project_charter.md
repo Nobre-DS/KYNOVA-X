@@ -165,3 +165,15 @@ Código versionado em `https://github.com/Nobre-DS/KYNOVA-X`, com Git e fluxo mu
 ## 11. Perspectiva de evolução - Inteligência preditiva aplicada à gestão oncológica
 
 Como evolução futura, a KYNOVA-X pretende integrar dados epidemiológicos, assistenciais e populacionais para desenvolver modelos preditivos capazes de identificar tendências da demanda oncológica e projetar necessidades de atendimento. A proposta inclui análises da capacidade instalada, da produção assistencial e do acesso aos serviços, utilizando fontes oficiais como INCA, CNES, DATASUS e IBGE. Essas funcionalidades dependerão da integração de novas bases, da disponibilidade de séries históricas e da validação dos modelos, não fazendo parte da implementação atual. Essa evolução busca ampliar o potencial da plataforma como instrumento de apoio ao planejamento e à tomada de decisão gerencial, em alinhamento ao ODS 3.
+
+<!-- KYNOVA_PUBLICO_SUS_AT_INICIO -->
+## Público-alvo definido para o Assessment
+
+A KYNOVA-X tem como público-alvo exclusivo os gestores do Sistema Único de Saúde (SUS), nas esferas federal, estadual e municipal, com atribuições de planejamento, organização, monitoramento e avaliação da atenção oncológica.
+
+A plataforma busca facilitar a consulta e a interpretação de informações epidemiológicas oficiais que possam subsidiar o planejamento da rede pública de atenção oncológica. No estágio atual, apresenta um recorte selecionado das estimativas do INCA e recursos de análise textual; não realiza dimensionamento de serviços nem oferece recomendações automáticas de alocação de recursos.
+
+A integração de dados populacionais e assistenciais, indicadores de acesso e capacidade instalada e análises preditivas constitui uma perspectiva de evolução. Essas funcionalidades dependem de novas fontes, de validação metodológica e da avaliação de gestores do SUS antes de qualquer utilização na tomada de decisão.
+
+As menções a outros públicos nas seções históricas dos TPs registram as etapas anteriores do desenvolvimento e não alteram o público-alvo exclusivo estabelecido para o Assessment.
+<!-- KYNOVA_PUBLICO_SUS_AT_FIM -->
