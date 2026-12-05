@@ -129,3 +129,39 @@ A aplicação ganhou quatro páginas Streamlit (`pages/`) para consultar estimat
 - A execução offline, a escala em grandes volumes e impacto assistencial/ESG não foram avaliados; não devem ser alegados.
 
 **Referências:** INCA (Estimativas 2026-2028); Nações Unidas (ODS 3 e 16); Hugging Face (modelo FLAN-T5-small); código em https://github.com/Nobre-DS/KYNOVA-X; uso do ChatGPT (OpenAI) como ferramenta de apoio ao desenvolvimento, mediante validação do usuário.
+
+---
+
+## 10. Adendo de consolidação do Assessment (05/12/2026)
+
+**Este adendo atualiza o estado corrente do projeto. Referências anteriores a FLAN-T5-small, 14 testes e publicação pendente descrevem etapas históricas do TP4/TP5, não o estado final da versão AT.**
+
+### 10.1. Produto final, escopo e entrega
+
+KYNOVA-X é um **protótipo local de apoio informacional** à organização de estimativas oncológicas do INCA. Integra cinco páginas do Streamlit, gráficos descritivos, filtros, dados tabulares e textuais, serviço FastAPI e sumarização com modelo local de linguagem. Mantém o compromisso com o pilar **S (social)** do ESG e o **ODS 3 (Saúde e Bem-Estar)**, complementado pela governança de dados e rastreabilidade (ODS 16). Não mede impacto real em saúde, não prevê a demanda por tratamento e não possui validação para decisões clínicas.
+
+### 10.2. LLM vigente e engenharia de prompts
+
+O protótipo TP4 utilizou `google/flan-t5-small` com instruções explícitas de formato e restrição factual, mas a geração em português apresentou eco, omissões e truncamento. A versão final do TP5 migrou para `recogna-nlp/ptt5-base-summ`, especializado em sumarização em português. O desenvolvimento comparou instruções, limites de tokens, tempo e cobertura informativa. A interface distingue três resultados: **saída real do LLM**, **síntese determinística por regras** e **síntese editorial de referência**, cada qual identificado segundo sua origem. O PTT5-Summ apresentou **4 de 7 marcadores** em um teste com texto oficial do INCA; 7/7 corresponde somente às sínteses não geradas pelo LLM. Esta diferença é preservada como controle de integridade acadêmica.
+
+### 10.3. Indicadores e metas realistas
+
+| Indicador | Evidência observada | Meta para aprimoramento / interpretação |
+|---|---|---|
+| Escopo tabular | 10 registros selecionados | Manter 100% de transparência sobre o recorte e origem da amostra. |
+| Textos web | 2 registros textuais, 1 elegível para demonstração de resumo | Expandir para vários textos com data, URL e método de extração documentados. |
+| Testes automatizados | 47 testes aprovados, 1 aviso, conforme capturas locais anteriores | Reexecutar testes após integração do AT; nenhuma regressão conhecida. |
+| Cobertura de marcadores do LLM | 4/7 em ensaio ilustrativo | Meta de pelo menos 6/7 em conjunto representativo de textos, ainda **não alcançada**. |
+| Avaliação de fidelidade | Revisão humana indispensável | Definir protocolo com avaliação cega antes de uso em rotina de planejamento. |
+| Tempo de inferência | Exemplos locais de aproximadamente 5,9 a 8,5 s | Monitorar latência por texto e plataforma; desempenho não generalizável. |
+| Indicador ESG/ODS | Alinhamento conceitual; nenhuma causalidade medida | Definir indicadores assistenciais somente com dados de oferta, acesso e população adequados. |
+
+### 10.4. Reprodutibilidade, responsáveis e restrições
+
+Código versionado em `https://github.com/Nobre-DS/KYNOVA-X`, com Git e fluxo multipágina; avaliação executável localmente pelo guia `README_AT_EXECUCAO.md`. Ambiente demonstrado em Python 3.11/macOS ARM64; o modelo PTT5 requer download separado de pesos de aproximadamente 900 MB; a incompatibilidade real de Protobuf foi resolvida com `protobuf==7.36.1`. A hospedagem pública não foi validada, pois o backend FastAPI e o modelo local exigem infraestrutura dedicada. Responsável: estudante autora; uso de ChatGPT/OpenAI como apoio à redação, à documentação e à revisão de código, com verificação humana obrigatória.
+
+**Documentos associados:** `docs/data_summary_report.md` (versão AT), `docs/CRISP_DM_AT.md`, `docs/MATRIZ_RUBRICA_AT.md` e `README_AT_EXECUCAO.md`.
+
+## 11. Perspectiva de evolução - Inteligência preditiva aplicada à gestão oncológica
+
+Como evolução futura, a KYNOVA-X pretende integrar dados epidemiológicos, assistenciais e populacionais para desenvolver modelos preditivos capazes de identificar tendências da demanda oncológica e projetar necessidades de atendimento. A proposta inclui análises da capacidade instalada, da produção assistencial e do acesso aos serviços, utilizando fontes oficiais como INCA, CNES, DATASUS e IBGE. Essas funcionalidades dependerão da integração de novas bases, da disponibilidade de séries históricas e da validação dos modelos, não fazendo parte da implementação atual. Essa evolução busca ampliar o potencial da plataforma como instrumento de apoio ao planejamento e à tomada de decisão gerencial, em alinhamento ao ODS 3.

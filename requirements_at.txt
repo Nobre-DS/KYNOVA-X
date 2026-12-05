@@ -1,0 +1,4 @@
+# Dependências para reproduzir a versão AT da KYNOVA-X.
+# Python 3.11 recomendado. Inclui a correção observada em 20/11/2026.
+-r requirements_tp5.txt
+protobuf==7.36.1

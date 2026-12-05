@@ -139,3 +139,43 @@ O TP4 comprovou integração via POST `/processar_texto` com FLAN-T5-small e JSO
 - Hugging Face. `google/flan-t5-small`. https://huggingface.co/google/flan-t5-small
 - Repositório: https://github.com/Nobre-DS/KYNOVA-X
 - ChatGPT (OpenAI) como apoio à redação, documentação e geração/revisão de código, sujeito a teste e validação humana.
+
+---
+
+## 8. Adendo técnico de dados e resultados do Assessment (05/12/2026)
+
+**Este adendo substitui a leitura temporal das informações antigas sobre FLAN-T5-small, 14 testes e publicação ainda pendente; tais passagens permanecem como histórico de desenvolvimento.**
+
+### 8.1. Inventário final das fontes utilizadas
+
+| Conjunto | Caminho no projeto | Volume demonstrativo | Origem e método | Papel no painel |
+|---|---|---:|---|---|
+| Estimativas de câncer | `data/raw/estimativas_inca_2026_amostra.csv` | 10 registros | Seleção de valores publicados pelo INCA para 2026 | Tabela, filtro por sexo, gráfico e insights com Pandas |
+| Texto INCA | `data/raw/conteudo_inca_web.csv` | 2 registros textuais | Requests + Beautiful Soup de uma página HTML oficial | Seleção de texto, envio à API e análise factual |
+| CSV importado pelo usuário | Sessão da aplicação | Variável | Upload do usuário | Complementação de tabela, sem conferir status oficial aos dados |
+
+O texto elegível para demonstrar a sumarização é apenas parte de uma publicação; não foi testado processamento de grandes volumes. O scraper utiliza uma **página HTML estática**; não há demonstração de extração de páginas JavaScript dinâmicas.
+
+### 8.2. Tratamento e validação
+
+Os arquivos são lidos por Pandas, com verificação de colunas, tipos, campos vazios, seleção de entradas e consistência do recorte apresentado. `st.cache_data` e `st.session_state` são usados nas páginas do Streamlit; upload/download de CSV está documentado e deve ser demonstrado em apresentação. Os indicadores numéricos são calculados deterministicamente, sem atribuir cálculos ao LLM.
+
+### 8.3. Versão final do LLM e auditoria
+
+**Modelo ativo:** `recogna-nlp/ptt5-base-summ`; modelo anterior `google/flan-t5-small` consta apenas no histórico. Inferência em CPU via Transformers/PyTorch; rota `POST /processar_texto` do FastAPI com `response_model` Pydantic, validação e exceções HTTP. Testes locais documentados mostraram saída PTT5-Summ com cobertura parcial **4/7 marcadores**; as saídas 7/7 advêm da **síntese por regras** ou da **referência editorial** e não constituem melhoria demonstrada do próprio LLM. Nenhum desses marcadores valida, sozinho, fidelidade semântica.
+
+### 8.4. Métricas finais e risco de extrapolação
+
+- Registro de 47 testes automatizados aprovados e 1 aviso no Mac, em captura disponibilizada anteriormente. Testes automatizados não substituem ensaios semânticos do LLM.
+- Execuções observadas de PTT5-Summ em aproximadamente 5,9–8,5 s, dependentes do texto e hardware.
+- Correção observada de erro Protobuf: `protobuf==7.36.1`; instalação padronizada em `requirements_at.txt`.
+- O recorte de dez linhas não serve para inferir taxas populacionais, acesso, capacidade instalada, causalidade nem impacto ESG real.
+- Outras bases propostas (IBGE, CNES, SIA/SUS, SIH/SUS, Painel-Oncologia) não foram incorporadas à demonstração atual.
+
+### 8.5. Versão e acesso
+
+Repositório GitHub público: https://github.com/Nobre-DS/KYNOVA-X. Código previamente publicado no commit `523bca5`; os arquivos adicionais do AT devem receber **novo commit** antes da submissão final. Não existe deploy público validado. Reprodução documentada em `README_AT_EXECUCAO.md`, com download separado dos pesos e dependências compatíveis.
+
+### 8.6. Referências e integridade
+
+INCA (Estimativas de Câncer 2026–2028 e conteúdo institucional coletado); Hugging Face `recogna-nlp/ptt5-base-summ`; documentação pública do FastAPI, Streamlit e GitHub; Objetivos de Desenvolvimento Sustentável das Nações Unidas; ChatGPT/OpenAI como ferramenta de apoio à documentação e ao desenvolvimento, com revisão e testes realizados pela autora. Separar sempre coleta oficial, processamento determinístico, texto gerado pelo LLM e referência editorial.
