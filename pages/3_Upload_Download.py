@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from pathlib import Path
 
-st.title("Upload e Download de Dados")
+st.title("Importação e exportação de dados")
 
 st.write(
     "Nesta página, é possível enviar um arquivo CSV "

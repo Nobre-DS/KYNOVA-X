@@ -83,7 +83,7 @@ if arquivo.exists():
         st.session_state.sexo_selecionado = "Todos"
 
     sexo_selecionado = st.selectbox(
-        "Selecione o sexo:",
+        "Sexo",
         ["Todos", "Homens", "Mulheres"],
         key="sexo_selecionado"
     )

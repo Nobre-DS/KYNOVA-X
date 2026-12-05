@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from pathlib import Path
 
-st.title("Informações da página do INCA")
+st.title("Conteúdo institucional do INCA")
 
 st.write(
     "Nesta página, são apresentadas informações "

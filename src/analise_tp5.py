@@ -99,28 +99,28 @@ def gerar_insights_amostra(df: pd.DataFrame) -> list[dict[str, str | int]]:
         segundo = grupo.iloc[1] if len(grupo) > 1 else None
         ano = int(lider['ano'])
         descricao = (
-            f'No recorte de {len(grupo)} registros amostrais de {sexo.lower()} ({ano}), '
+            f'Na amostra de {len(grupo)} registros de {sexo.lower()} ({ano}), '
             f'{lider["localizacao"]} apresenta {int(lider["casos"]):,} casos novos estimados.'
             .replace(',', '.')
         )
         if segundo is not None:
             descricao += (
-                f' O próximo valor na amostra é {segundo["localizacao"]}: '
+                f' Em seguida aparece {segundo["localizacao"]}: '
                 f'{int(segundo["casos"]):,}.'
             ).replace(',', '.')
         insights.append({
-            'titulo': f'Maior valor na amostra — {sexo}',
+            'titulo': f'Maior estimativa entre os registros selecionados: {sexo}',
             'descricao': descricao,
             'valor': int(lider['casos']),
             'fonte': 'data/raw/estimativas_inca_2026_amostra.csv (seleção da publicação INCA)',
             'relevancia': (
-                'ODS 3 (dimensão social do ESG): orienta quais temas merecem exame '
-                'posterior com dados de oferta de serviços e população, sem estabelecer '
-                'prioridade de investimento apenas com esta amostra.'
+                'ODS 3: o indicador caracteriza parte do perfil epidemiológico. '
+                'O planejamento da rede exige dados de população, oferta e acesso, '
+                'sem definir investimentos apenas com esta seleção.'
             ),
             'limite': (
-                'Não representa ranking nacional completo, taxa padronizada, '
-                'demanda de consultas ou impacto assistencial observado.'
+                'Os dados não representam um ranking nacional completo ou uma taxa padronizada, '
+                'nem permitem estimar atendimentos ou comprovar resultados assistenciais.'
             ),
         })
     return insights

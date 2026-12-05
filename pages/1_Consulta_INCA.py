@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 from pathlib import Path
 
-st.title("Consulta de Estimativas do INCA")
+st.title("Consulta às estimativas do INCA")
 
 st.write(
     "Nesta página, é possível consultar uma amostra das "
@@ -15,7 +15,7 @@ if arquivo.exists():
     df = pd.read_csv(arquivo)
 
     sexo = st.selectbox(
-        "Selecione o sexo:",
+        "Sexo",
         ["Todos", "Homens", "Mulheres"]
     )
 

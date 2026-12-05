@@ -7,20 +7,20 @@ from src.coleta_web_dinamica_at import (
 )
 
 st.title("Coleta de dados da web")
-st.info("A coleta original da KYNOVA-X utiliza HTML estático. Esta página permite "
-        "comparar o conteúdo antes e depois da execução de JavaScript. "
-        "O teste local não comprova que o site do INCA disponibilize dados adicionais dessa forma.")
+st.info("A coleta original utiliza conteúdo HTML disponível na página do INCA. Esta ferramenta compara "
+        "o conteúdo inicial com o resultado obtido após o processamento de JavaScript. "
+        "O exemplo local verifica o funcionamento do processo, mas não comprova a existência de novos dados no site do INCA.")
 
 modo = st.radio("Fonte para consulta", ["Exemplo local de teste",
                                         "Página oficial do INCA"],
                 key="coleta_at_modo")
-with st.expander("Configuração necessária para executar a coleta"):
+with st.expander("Configuração da coleta"):
     st.code("python -m pip install -r requirements_dinamico_at.txt\n"
             "python -m playwright install chromium", language="bash")
 
 if st.button("Iniciar coleta", type="primary"):
     try:
-        with st.spinner("Carregando e analisando a página..."):
+        with st.spinner("Consultando a página..."):
             if modo == "Exemplo local de teste":
                 resultado = executar_teste_local()
             else:
@@ -30,13 +30,13 @@ if st.button("Iniciar coleta", type="primary"):
         c2.metric("Trechos após o JavaScript", len(resultado["com_js"]))
         c3.metric("Novos trechos encontrados", len(resultado["novos_apos_js"]))
         if resultado["exemplo_tecnico"]:
-            st.info("O exemplo utiliza conteúdo fictício para verificar o funcionamento da coleta.")
+            st.info("O exemplo utiliza dados simulados para testar a renderização da página.")
         elif resultado["novos_apos_js"]:
             st.success("A página apresentou trechos adicionais após a execução de JavaScript. "
-                       "Confira a origem e a relevância dos dados antes de utilizá-los.")
+                       "Verifique a procedência e a pertinência dos dados antes de utilizá-los.")
         else:
             st.info("Não foram encontrados trechos adicionais após a execução de JavaScript.")
-        st.write("Fonte consultada:", resultado["origem"])
+        st.write("Página consultada:", resultado["origem"])
         st.dataframe(pd.DataFrame(resultado["com_js"]), use_container_width=True, hide_index=True)
     except (FonteBloqueada, RuntimeError, OSError, ValueError) as exc:
         st.error(str(exc))

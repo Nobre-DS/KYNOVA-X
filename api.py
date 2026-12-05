@@ -5,7 +5,7 @@ from pathlib import Path
 import csv
 
 app = FastAPI(
-    title="KYNOVA-X | API de Dados Oncológicos",
+    title="KYNOVA-X: API de dados oncológicos",
     description=(
         "API para consulta de uma amostra demonstrativa das estimativas "
         "de câncer do INCA e inclusão de registros adicionais. "

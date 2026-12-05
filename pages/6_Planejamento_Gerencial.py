@@ -15,11 +15,11 @@ AMOSTRA = RAIZ / "data" / "raw" / "estimativas_inca_2026_amostra.csv"
 TEXTOS = RAIZ / "data" / "raw" / "conteudo_inca_web.csv"
 
 st.title("Planejamento da atenção oncológica")
-st.warning("Esta análise utiliza dez registros selecionados das estimativas do INCA. "
-           "Os resultados não representam a incidência total de câncer no Brasil nem permitem "
-           "estimar a demanda por serviços ou os resultados da assistência.")
-st.caption("Consulte as estimativas selecionadas, confira a qualidade dos registros "
-           "e identifique informações relevantes para análises futuras.")
+st.warning("A consulta utiliza dez registros selecionados das estimativas do INCA para 2026 a 2028. "
+           "Os dados não representam a incidência nacional completa e não permitem "
+           "dimensionar a rede de serviços ou avaliar resultados assistenciais.")
+st.caption("Consulte os registros, confira sua qualidade "
+           "e explore informações que poderão apoiar o planejamento do SUS.")
 
 @st.cache_data(show_spinner=False)
 def carregar_amostra(arquivo: str, modificacao: float) -> pd.DataFrame:
@@ -38,14 +38,14 @@ a.metric("Registros disponíveis", q["linhas"])
 b.metric("Campos preenchidos", f'{q["completude_pct"]:.1f}%')
 c.metric("Registros sem lacunas", q["linhas_completas"])
 d.metric("Registros duplicados", q["duplicatas"])
-st.caption("Os números acima descrevem a qualidade da amostra utilizada, não o desempenho dos serviços. "
-           "Fonte: INCA, estimativas 2026–2028 (registros selecionados).")
+st.caption("Os indicadores mostram a qualidade dos registros utilizados e não avaliam o desempenho dos serviços. "
+           "Fonte: INCA, estimativas anuais para 2026 a 2028. Registros selecionados.")
 
 aba_exploracao, aba_textos, aba_csv, aba_planejamento = st.tabs([
     "Estimativas selecionadas", "Conteúdo coletado", "Importar dados", "Apoio ao planejamento"
 ])
 with aba_exploracao:
-    ano = st.selectbox("Ano de referência", sorted(df["ano"].unique().tolist()),
+    ano = st.selectbox("Ano identificado nos registros", sorted(df["ano"].unique().tolist()),
                        key="gestao_ano_at")
     sexos = st.multiselect("Sexo", ["Homens", "Mulheres"],
                            default=["Homens", "Mulheres"], key="gestao_sexo_at")
@@ -67,10 +67,10 @@ with aba_exploracao:
         except ImportError:
             st.bar_chart(resumo.set_index("localizacao")["casos"])
         st.download_button("Baixar dados selecionados", csv_seguro(
-            resumo.assign(fonte="INCA — seleção de registros")),
+            resumo.assign(fonte="INCA, registros selecionados")),
             file_name="kynova_estimativas_selecionadas.csv", mime="text/csv")
-        st.info("Os dados permitem comparar os registros selecionados, mas não são suficientes "
-                "para estabelecer prioridades de investimento ou dimensionar serviços.")
+        st.info("Os registros permitem realizar comparações descritivas, mas não são suficientes "
+                "para definir investimentos ou dimensionar a assistência.")
 
 with aba_textos:
     try:
@@ -92,12 +92,12 @@ with aba_textos:
                 ax.axis("off")
                 st.pyplot(fig)
                 plt.close(fig)
-                st.caption("Nuvem gerada a partir do texto selecionado da página do INCA.")
+                st.caption("Termos identificados no conteúdo institucional consultado.")
             except ImportError:
-                st.caption("A nuvem de palavras não está habilitada. O gráfico de frequência permanece disponível. "
-                           "Para ativá-la, instale as dependências de requirements_visuais_at.txt.")
-        st.caption("Frequência de palavras encontradas no conteúdo textual coletado da página do INCA. "
-                   "Esta análise não avalia a qualidade dos resumos gerados por IA.")
+                st.caption("A nuvem de palavras está indisponível. O gráfico de frequência continua disponível. "
+                           "Para utilizá-la, instale as bibliotecas opcionais indicadas na documentação.")
+        st.caption("Frequência de termos presentes no texto institucional coletado do INCA. "
+                   "A frequência dos termos não avalia a qualidade dos resumos produzidos pela IA.")
     except (OSError, pd.errors.ParserError):
         st.warning("Não foi possível carregar o texto coletado.")
 
@@ -119,16 +119,16 @@ with aba_csv:
             st.error(f"O arquivo não pôde ser importado: {erro}")
 
 with aba_planejamento:
-    st.subheader("Informações para o planejamento")
+    st.subheader("Questões para o planejamento")
     st.dataframe(pd.DataFrame([
         {"Pergunta de gestão": "Quais tipos de câncer merecem análise mais detalhada?",
          "Dados necessários": "INCA e dados populacionais do IBGE", "Situação": "Análise inicial com os registros selecionados"},
         {"Pergunta de gestão": "Qual é o tempo até o primeiro tratamento?",
-         "Dados necessários": "Painel-Oncologia (DATASUS)", "Situação": "Integração prevista"},
+         "Dados necessários": "Painel-Oncologia (DATASUS)", "Situação": "Fonte ainda não integrada"},
         {"Pergunta de gestão": "A oferta de serviços acompanha a demanda?",
-         "Dados necessários": "CNES e registros de produção e agendamento", "Situação": "Integração prevista"},
+         "Dados necessários": "CNES e registros de produção e agendamento", "Situação": "Fonte ainda não integrada"},
         {"Pergunta de gestão": "Como a demanda poderá evoluir nos próximos anos?",
-         "Dados necessários": "Séries históricas e modelos preditivos validados", "Situação": "Estudo futuro; previsão ainda não implementada"},
+         "Dados necessários": "Séries históricas e modelos preditivos validados", "Situação": "Análise preditiva ainda não implementada"},
     ]), hide_index=True, use_container_width=True)
     st.caption("O detalhamento dos indicadores, suas metas e limitações está disponível "
                "na documentação técnica do projeto.")
