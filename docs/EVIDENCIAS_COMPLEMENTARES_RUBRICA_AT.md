@@ -2,7 +2,7 @@
 
 **Situação deste pacote:** arquivos produzidos como complemento local, **não publicados automaticamente** no GitHub. Revisar resultados no Mac e publicar somente após testes.
 
-## Aula de 03/12/2026 — registro conferido na transcrição
+## Aula de 03/12/2026 - registro conferido na transcrição
 
 O professor Renan destacou a continuidade de Project Charter/Data Summary Report; o ciclo coleta → análise → visualização → LLM; o contraste entre modelo e *baseline* determinístico; métricas de avaliação; rastreabilidade das fontes; barreiras em código e revisão humana para operações sensíveis. O professor indicou apresentação como etapa distinta e extensão do prazo do projeto para domingo. A aula **não torna obrigatório** substituir o resumo por agente e não exige modelo preditivo.
 
