@@ -57,14 +57,6 @@ python -m streamlit run app.py
 
 Acessar `http://127.0.0.1:8000/docs` para documentação da API e `http://localhost:8501` (ou porta informada no terminal) para o painel. Na barra lateral, abrir **Dashboard IA** e gerar resumo com o texto INCA. Manter os dois servidores ativos simultaneamente.
 
-## Como conferir a entrega
-
-1. Na página inicial, confirmar filtro por sexo, upload/download CSV e acesso às páginas adicionais.
-2. Na página de IA, confirmar os 10 registros amostrais, 2 registros textuais, gráfico, métricas e insights calculados com Pandas.
-3. Acionar `Gerar resumo local` sobre o texto oficial. Conferir nome do modelo, tempo de execução e resposta textual.
-4. Observar que a **saída do PTT5-Summ não está validada semanticamente**. A aplicação sinaliza lacunas; os resultados da síntese por regras e da referência editorial **não são atribuídos ao modelo**.
-5. Executar os testes automatizados. Foram **47 testes aprovados (1 warning)** em registro anterior no Mac; número de testes da versão publicada deve ser conferido novamente após o commit do AT.
-
 ## Problemas conhecidos e solução
 
 | Sintoma | Causa provável / solução |
