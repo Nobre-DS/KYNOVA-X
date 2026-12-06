@@ -4,7 +4,7 @@
 **Repositório:** https://github.com/Nobre-DS/KYNOVA-X  
 **Escopo:** protótipo acadêmico local, não implantado em produção.  
 
-## Assessement (AT)
+## Resumo
 
 - Painel multipágina em Streamlit, com filtros, tabela, gráfico e upload/download de CSV (funcionalidade já demonstrada nos TPs).
 - Dados tabulares selecionados de estimativas do INCA: 10 registros acadêmicos; texto obtido de página oficial por Requests e Beautiful Soup: 2 registros.
