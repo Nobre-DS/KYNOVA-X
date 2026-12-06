@@ -1,8 +1,8 @@
-# KYNOVA-X — Indicadores mensuráveis, metas e aplicação gerencial (AT)
+# KYNOVA-X - Indicadores mensuráveis, metas e aplicação gerencial (AT)
 
 **Escopo:** complemento acadêmico. O protótipo usa apenas dez registros tabulares selecionados e dois registros textuais do INCA. Não há indicadores de produção, oferta, acesso ou resultado clínico coletados até esta etapa.
 
-## 1. Linha de base verificável — amostra selecionada
+## 1. Linha de base verificável - amostra selecionada
 
 A verificação executada sobre `data/raw/estimativas_inca_2026_amostra.csv` registrou:
 
@@ -41,7 +41,7 @@ As metas acima são **propostas técnicas**, não comprovação de impacto clín
 
 **Condição:** CNES, IBGE, DATASUS e PAINEL-Oncologia ainda não foram integrados. Nenhum modelo preditivo foi treinado ou validado. A arquitetura deve preservar unidade de análise, período, origem e qualidade de cada fonte.
 
-## 4. ESG e ODS — limites honestos
+## 4. ESG e ODS - limites honestos
 
 - **Social (S), ODS 3:** acesso mais organizado a dados oncológicos e possibilidade futura de avaliar necessidades. Efeitos no tempo de acesso, filas, morbidade ou mortalidade **não medidos**.
 - **Governança (G), ODS 16 (relação conceitual):** transparência de origem, validação de upload, divulgação das limitações e da qualidade da sumarização do LLM.
