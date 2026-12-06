@@ -74,13 +74,13 @@ Acessar `http://127.0.0.1:8000/docs` para documentação da API e `http://localh
 
 Não enviado `.venv*`, `modelos/`, caches, arquivos `.env`, chaves, nem dados pessoais ao GitHub. A amostra de 10 linhas não mede a realidade completa da incidência de câncer no país. Não utilizar resumos gerados sem revisão humana como base clínica ou decisão sobre pacientes.
 
+
 ## Documentos metodológicos
 
-- `docs/project_charter.md` - propósito, escopo, metas e riscos do TDSP.
-- `docs/data_summary_report.md` - origens, preparação e limites das bases.
-- `docs/CRISP_DM_AT.md` - seis fases de Ciência de Dados com rastreabilidade.
-- `docs/MATRIZ_RUBRICA_AT.md` - demonstração e ressalvas item a item da rubrica.
-- `extras/ROTEIRO_APRESENTACAO_AT.md` - roteiro de 10-15 minutos para apresentação ao vivo ou gravação.
+- `docs/project_charter.md` — Carta de Projeto (Project Charter): problema de negócio, objetivos, escopo, stakeholders, metas e riscos, conforme o TDSP.
+- `docs/data_summary_report.md` — Relatório de Dados (Data Summary Report): fontes oficiais, preparação, proveniência e limitações dos dados.
+- `docs/CRISP_DM_AT.md` — Documentação das seis fases do CRISP-DM aplicadas ao KYNOVA-X.
+
 
 ## Fontes 
 
