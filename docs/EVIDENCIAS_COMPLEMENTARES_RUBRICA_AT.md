@@ -1,4 +1,4 @@
-# Evidências complementares e pendências remanescentes — Assessment KYNOVA-X
+# Evidências complementares e pendências remanescentes - Assessment KYNOVA-X
 
 **Situação deste pacote:** arquivos produzidos como complemento local, **não publicados automaticamente** no GitHub. Revisar resultados no Mac e publicar somente após testes.
 
