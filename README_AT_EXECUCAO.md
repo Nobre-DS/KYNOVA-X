@@ -93,6 +93,6 @@ Não enviar `.venv*`, `modelos/`, caches, arquivos `.env`, chaves, nem dados pes
 - `docs/MATRIZ_RUBRICA_AT.md` - demonstração e ressalvas item a item da rubrica.
 - `extras/ROTEIRO_APRESENTACAO_AT.md` - roteiro de 10-15 minutos para apresentação ao vivo ou gravação.
 
-## Fontes e apoio de IA
+## Fontes 
 
-INCA (estimativas de câncer 2026-2028); fonte textual INCA, repositório GitHub; modelo Hugging Face `recogna-nlp/ptt5-base-summ`; uso do ChatGPT/OpenAI como apoio à documentação, revisão de código e redação, sob verificação humana.
+INCA (estimativas de câncer 2026-2028); fonte textual INCA, repositório GitHub; modelo Hugging Face `recogna-nlp/ptt5-base-summ`.
