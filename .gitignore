@@ -19,3 +19,9 @@ data/processed/registros_api.csv
 
 .venv_tp4/
 modelos/
+
+# Ambientes virtuais Python
+.venv_*/
+
+# Configurações locais do VS Code
+.vscode/
