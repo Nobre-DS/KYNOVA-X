@@ -3,11 +3,8 @@
 **Projeto:** Plataforma de Inteligência de Dados para o Planejamento da Atenção Oncológica  
 **Repositório:** https://github.com/Nobre-DS/KYNOVA-X  
 **Escopo:** protótipo acadêmico local, não implantado em produção.  
-**Versão do código anteriormente publicada:** commit `523bca5`. O pacote AT deverá ser versionado em um novo commit antes da entrega final.
 
-**Resultado do TP5:** retorno da avaliação do professor de 27/11/2026 com os 8 critérios assinalados como demonstrados; a rubrica do Assessment contém requisitos adicionais que exigem comprovação própria.
-
-## O que o professor encontrará
+## Assessement (AT)
 
 - Painel multipágina em Streamlit, com filtros, tabela, gráfico e upload/download de CSV (funcionalidade já demonstrada nos TPs).
 - Dados tabulares selecionados de estimativas do INCA: 10 registros acadêmicos; texto obtido de página oficial por Requests e Beautiful Soup: 2 registros.
@@ -15,7 +12,7 @@
 - LLM local `recogna-nlp/ptt5-base-summ`, com pesos armazenados fora do Git; resposta original exibida separadamente de uma síntese factual por regras e uma referência editorial.
 - Artefatos TDSP e CRISP-DM na pasta `docs/`, testes automatizados em `tests/` e arquivos CSV em `data/raw/`.
 
-## Requisitos de hardware e software
+## Hardware e software
 
 - Python **3.11** recomendado; ambiente demonstrado em macOS com processador Apple Silicon ARM64.
 - A máquina do avaliador deve ter memória e armazenamento suficientes para instalar dependências e aproximadamente **900 MB** de pesos do modelo (mais bibliotecas, ambiente Python e cache).
@@ -75,7 +72,7 @@ Acessar `http://127.0.0.1:8000/docs` para documentação da API e `http://localh
 
 ## Segurança e integridade científica
 
-Não enviar `.venv*`, `modelos/`, caches, arquivos `.env`, chaves, nem dados pessoais ao GitHub. A amostra de 10 linhas não mede a realidade completa da incidência de câncer no país. Não utilizar resumos gerados sem revisão humana como base clínica ou decisão sobre pacientes.
+Não enviado `.venv*`, `modelos/`, caches, arquivos `.env`, chaves, nem dados pessoais ao GitHub. A amostra de 10 linhas não mede a realidade completa da incidência de câncer no país. Não utilizar resumos gerados sem revisão humana como base clínica ou decisão sobre pacientes.
 
 ## Documentos metodológicos
 
