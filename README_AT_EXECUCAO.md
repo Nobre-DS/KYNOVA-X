@@ -77,9 +77,9 @@ Não enviado `.venv*`, `modelos/`, caches, arquivos `.env`, chaves, nem dados pe
 
 ## Documentos metodológicos
 
-- `docs/project_charter.md` — Carta de Projeto (Project Charter): problema de negócio, objetivos, escopo, stakeholders, metas e riscos, conforme o TDSP.
-- `docs/data_summary_report.md` — Relatório de Dados (Data Summary Report): fontes oficiais, preparação, proveniência e limitações dos dados.
-- `docs/CRISP_DM_AT.md` — Documentação das seis fases do CRISP-DM aplicadas ao KYNOVA-X.
+- `docs/project_charter.md` - Carta de Projeto (Project Charter): problema de negócio, objetivos, escopo, stakeholders, metas e riscos, conforme o TDSP.
+- `docs/data_summary_report.md` - Relatório de Dados (Data Summary Report): fontes oficiais, preparação, proveniência e limitações dos dados.
+- `docs/CRISP_DM_AT.md` - Documentação das seis fases do CRISP-DM aplicadas ao KYNOVA-X.
 
 
 ## Fontes 
